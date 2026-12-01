@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-orange: #F26B1D;
+    --brand-amber: #FF8E3C;
+    --brand-gold: #FFB26B;
+    --brand-ember: #D94E0F;
+    --brand-deep: #A93807;
+    --ink-primary: #171412;
+    --ink-secondary: #57534E;
+    --ink-muted: #78716C;
+    --surface-cream: #FFFDFB;
+    --surface-peach: #FFF5ED;
+  }
+
+  html {
+    font-family: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    scroll-padding-top: 84px;
+  }
+
+  .font-mono-num {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Signature logo-derived gradients */
+.bg-brand-gradient {
+  background: linear-gradient(135deg, #F26B1D 0%, #FF8A3D 50%, #E0520B 100%);
+}
+
+.bg-brand-gradient-hover:hover {
+  background: linear-gradient(135deg, #E35D12 0%, #F27829 50%, #C94407 100%);
+}
+
+.text-brand-gradient {
+  background: linear-gradient(135deg, #E04F0B 0%, #F26B1D 45%, #FF9642 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-brand-gradient-light {
+  background: linear-gradient(135deg, #FFB36B 0%, #FF8A3D 50%, #F26B1D 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-mesh {
+  background-color: #FFFDFB;
+  background-image:
+    radial-gradient(ellipse 80% 55% at 50% -10%, rgba(242, 107, 29, 0.16), transparent 65%),
+    radial-gradient(ellipse 45% 40% at 85% 18%, rgba(255, 166, 94, 0.15), transparent 60%),
+    radial-gradient(ellipse 45% 38% at 15% 24%, rgba(29, 79, 215, 0.05), transparent 60%);
+}
+
+.dark-mesh {
+  background-color: #15110F;
+  background-image:
+    radial-gradient(ellipse 65% 50% at 80% 15%, rgba(242, 107, 29, 0.18), transparent 65%),
+    radial-gradient(ellipse 50% 45% at 15% 85%, rgba(255, 138, 61, 0.12), transparent 60%);
+}
+
+.warm-mesh-card {
+  background: linear-gradient(145deg, #FFFFFF 0%, #FFF7F0 65%, #FFEAD9 100%);
+}
+
+.peach-banner-gradient {
+  background: linear-gradient(135deg, #FFF5EC 0%, #FFE8D6 48%, #FFF8F2 100%);
+}
+
+.shadow-brand {
+  box-shadow: 0 12px 30px -8px rgba(242, 107, 29, 0.42), 0 4px 10px -4px rgba(242, 107, 29, 0.22);
+}
+
+.shadow-card {
+  box-shadow: 0 1px 2px rgba(23, 20, 18, 0.04), 0 12px 32px -12px rgba(23, 20, 18, 0.08);
+}
+
+.shadow-app-frame {
+  box-shadow:
+    0 32px 72px -18px rgba(23, 20, 18, 0.16),
+    0 12px 28px -10px rgba(242, 107, 29, 0.12),
+    0 0 0 1px rgba(23, 20, 18, 0.08);
+}
+
+/* Subtle grid texture */
+.bg-subtle-grid {
+  background-image: linear-gradient(to right, rgba(23, 20, 18, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(23, 20, 18, 0.035) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-4px); }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5s ease-in-out infinite;
+}
